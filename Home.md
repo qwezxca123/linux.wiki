@@ -78,3 +78,17 @@ TIME    實際使用CPU的時間
 COMMAND 指令
 </pre>
 <pre> pstree 列出關聯列表(樹狀圖)</pre>
+# &背景執行
+<pre>
+指令最後加上&，即背景執行
+
+jobs 查詢背景工作
+
+fg ( %編號 / PID) 將工作放到前景
+
+bg ( %編號 / PID) 使工作繼續執行
+
+kill ( %編號 / PID) 刪除工作
+
+ctrl + z 將工作暫停放到背景
+</pre>
