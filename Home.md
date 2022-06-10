@@ -55,4 +55,10 @@ x 可執行，進入目錄以及執行檔案
 456表群組成員權限
 789表其他使用者權限
 </pre>
-
+# && || ;
+<pre>
+a && b a成功，執行b
+a || b a失敗，執行b
+a ; b  執行a，執行b
+</pre>
+![image](https://user-images.githubusercontent.com/79677968/173043237-2bd42bb7-d927-440d-a08e-dad9746dc13e.png)
