@@ -29,12 +29,15 @@ find 目錄 參數
 -empty 找空檔案
 -exec  對結果執行指令
 -user  檔案擁有者
+-size  檔案大小
+(例:find . -size +50M -size -100M 找出檔案大小為50~100M的檔案)
 -mtime 最後修改時間(天)
 -mmin  最後修改時間(分)
 -atime 最後存取時間(天)
 -amin  最後存取時間(分)
--ctime
--cmin
+-ctime 檔案資訊修改時間(天)
+-cmin  檔案資訊修改時間(分)
+(例:find . -mtime +3 -mtime -10 找修改時間在3~10天前的檔案)
 參數前加'!'為排除
 </pre>
 
