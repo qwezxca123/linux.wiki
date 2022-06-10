@@ -19,6 +19,24 @@ mount 查詢掛載裝置和位置
 mount -t 格式 設備路徑 掛載路徑
 umount 欲卸載路徑
 </pre>
+# find
+<pre>
+find 目錄 參數
+參數:
+-name  檔案名稱
+-type  檔案類型(d目錄,f一般檔案)
+-perm  檔案權限
+-empty 找空檔案
+-exec  對結果執行指令
+-user  檔案擁有者
+-mtime 最後修改時間(天)
+-mmin  最後修改時間(分)
+-atime 最後存取時間(天)
+-amin  最後存取時間(分)
+-ctime
+-cmin
+參數前加'!'為排除
+</pre>
 
 
 
