@@ -13,5 +13,12 @@
 </pre>
 ![image](https://user-images.githubusercontent.com/79677968/173031603-9b3a512a-e313-4968-a37d-ec0b06d126ba.png)
 ![image](https://user-images.githubusercontent.com/79677968/173031635-ecfb3bf9-4765-4050-8164-e9249e156b40.png)
-# 
+# mount
+<pre>
+mount 查詢掛載裝置和位置
+mount -t 格式 設備路徑 掛載路徑
+umount 欲卸載路徑
+</pre>
+
+
 
