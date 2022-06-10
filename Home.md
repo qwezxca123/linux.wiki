@@ -1,1 +1,3 @@
-Welcome to the linux wiki! 123
+<pre>
+echo $?
+</pre>
