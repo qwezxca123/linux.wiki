@@ -77,4 +77,4 @@ START   啟動日期
 TIME    實際使用CPU的時間
 COMMAND 指令
 </pre>
-<pre> pstree 列出關聯列表 </pre>
+<pre> pstree 列出關聯列表(樹狀圖)</pre>
