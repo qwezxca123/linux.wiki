@@ -62,3 +62,5 @@ a || b a失敗，執行b
 a ; b  執行a，執行b
 </pre>
 ![image](https://user-images.githubusercontent.com/79677968/173043237-2bd42bb7-d927-440d-a08e-dad9746dc13e.png)
+# 行程狀態
+![image](https://user-images.githubusercontent.com/79677968/173044943-bbcac4af-63d3-4a69-be5b-da8baa020e59.png)
