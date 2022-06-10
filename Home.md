@@ -64,3 +64,16 @@ a ; b  執行a，執行b
 ![image](https://user-images.githubusercontent.com/79677968/173043237-2bd42bb7-d927-440d-a08e-dad9746dc13e.png)
 # 行程狀態
 ![image](https://user-images.githubusercontent.com/79677968/173044943-bbcac4af-63d3-4a69-be5b-da8baa020e59.png)
+<pre>
+USER    擁有者
+PID     編號
+%CPU    CPU使用率
+%MEM    記憶體使用率
+VSZ     虛擬記憶體使用量(KB)
+RSS     固定占用記憶體(KB)
+TTY     終端產生編號
+STAT    狀態(S睡眠，R執行)
+START   啟動日期
+TIME    實際使用CPU的時間
+COMMAND 指令
+</pre>
