@@ -92,10 +92,16 @@ bg ( %編號 / PID) 使工作繼續執行
 kill ( %編號 / PID) 刪除工作
 
 ctrl + z 將工作暫停放到背景
+
+補充:
+kill -l 可看到不同的方法參數
 </pre>
 # 指令優先
 <pre>
 nice -n 數字 指令
+renice -n 數字 PID 更新nice值
 數字在-20 ~ 19間，越小越優先，預設為0
 使用指令 ps o command,ni 可查看
+
+另外PRI為linux系統定義的優先權序，預設80，小的優先
 </pre>
