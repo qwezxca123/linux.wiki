@@ -1,5 +1,6 @@
 # $
 ![image](https://user-images.githubusercontent.com/79677968/173026256-92138537-89be-4bd1-9b73-a3d289feae6c.png)
+補充 '!!' 會輸出上個指令
 # tar
 <pre>
 參數:
@@ -91,4 +92,9 @@ bg ( %編號 / PID) 使工作繼續執行
 kill ( %編號 / PID) 刪除工作
 
 ctrl + z 將工作暫停放到背景
+</pre>
+# 指令優先
+<pre>
+nice -n 數字 指令
+數字在-20 ~ 19間，越小越優先
 </pre>
