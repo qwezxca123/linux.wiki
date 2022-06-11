@@ -106,3 +106,12 @@ renice -n 數字 PID 更新nice值
 另外PRI為linux系統定義的優先權序，預設80，小的優先
 </pre>
 ![image](https://user-images.githubusercontent.com/79677968/173183137-c67ec205-a3eb-4876-aa65-213868afb8c0.png)
+# 內、外部命令
+## 內部命令(內建在shell的指令)
+![image](https://user-images.githubusercontent.com/79677968/173193275-7be34ad6-944b-4304-ac94-7c62f048175d.png)
+## 外部命令(額外的執行檔或指令稿)
+![image](https://user-images.githubusercontent.com/79677968/173193337-a4e81f25-5042-496b-abdd-72c7055c4803.png)
+<pre>外部命令會另外產生行程，效率較低</pre>
+# ()
+![image](https://user-images.githubusercontent.com/79677968/173193247-f4fa392e-b916-40c9-a20e-58750db8e461.png)
+<pre>()會產生子程序，子程序本不影響母層級</pre>
