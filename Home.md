@@ -101,7 +101,7 @@ kill -l 可看到不同的方法參數
 nice -n 數字 指令
 renice -n 數字 PID 更新nice值
 數字在-20 ~ 19間，越小越優先，預設為0
-使用指令 ps o command,ni 可查看
 
 另外PRI為linux系統定義的優先權序，預設80，小的優先
 </pre>
+![image](https://user-images.githubusercontent.com/79677968/173183137-c67ec205-a3eb-4876-aa65-213868afb8c0.png)
