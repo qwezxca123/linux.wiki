@@ -1,7 +1,11 @@
 # $
 ![image](https://user-images.githubusercontent.com/79677968/173026256-92138537-89be-4bd1-9b73-a3d289feae6c.png)
-<pre>補充 '!!' 會輸出上個指令
-'$$'輸出當前shell的PID</pre>
+<pre>
+補充
+'!!' 會輸出上個指令
+'$$'輸出當前shell的PID
+'$_'輸出最後一個參數(指令的最末參數或執行指令後的輸出)
+</pre>
 # tar
 <pre>
 參數:
@@ -119,4 +123,12 @@ renice -n 數字 PID 更新nice值
 ![image](https://user-images.githubusercontent.com/79677968/173193932-4573fbd3-a181-487b-ac35-7de170a65f3a.png)
 <pre>
 原為${}，{}可省略。
+</pre>
+# 殭屍行程
+<pre>
+子程序結束後的產物，一般會馬上被回收佔用資源
+</pre>
+# 孤兒行程
+<pre>
+母程序比子程序早結束
 </pre>
