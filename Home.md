@@ -115,3 +115,8 @@ renice -n 數字 PID 更新nice值
 # ()
 ![image](https://user-images.githubusercontent.com/79677968/173193247-f4fa392e-b916-40c9-a20e-58750db8e461.png)
 <pre>()會產生子程序，子程序本不影響母層級</pre>
+# ${}
+![image](https://user-images.githubusercontent.com/79677968/173193932-4573fbd3-a181-487b-ac35-7de170a65f3a.png)
+<pre>
+原為${}，{}可省略。
+</pre>
