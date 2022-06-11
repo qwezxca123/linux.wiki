@@ -1,6 +1,7 @@
 # $
 ![image](https://user-images.githubusercontent.com/79677968/173026256-92138537-89be-4bd1-9b73-a3d289feae6c.png)
-<pre>補充 '!!' 會輸出上個指令</pre>
+<pre>補充 '!!' 會輸出上個指令
+'$$'輸出當前shell的PID</pre>
 # tar
 <pre>
 參數:
