@@ -133,3 +133,6 @@ renice -n 數字 PID 更新nice值
 母程序比子程序早結束行成孤兒程序
 將會被第一支程序接管
 </pre>
+# su -
+<pre>仿照使用者登入，進入一個完整的shell環境(環境變數改變)</pre>
+![image](https://user-images.githubusercontent.com/79677968/173215157-20168cdc-8ebc-4d6b-9d8f-7c1e4295a0ba.png)
