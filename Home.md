@@ -154,6 +154,7 @@ firewalld 的區域（zone）可用來設定網路連線、介面等所處的運
 ![image](https://user-images.githubusercontent.com/79677968/173216905-a421968d-6009-4b9f-ac04-0e3a8b4ccee5.png)
 <br>from https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/
 <pre>
-firewall-cmd --get-zones            列出已定義好的區域
-sudo firewall-cmd --list-all-zones  列出所有區域及詳細內容
+firewall-cmd --get-zones               列出已定義好的區域
+sudo firewall-cmd --list-all-zones     列出所有區域及詳細內容
+firewall-cmd --set-default-zone=區域    改變預設區域  
 </pre>
