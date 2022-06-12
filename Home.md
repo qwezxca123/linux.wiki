@@ -145,6 +145,7 @@ set | more  更多環境變量
 <pre>
 systemctl status firewalld  查看防火牆狀態
 systemctl stop firewalld    停用防火牆
+systemctl start firewalld   開啟防火牆
 systemctl disable firewalld 關閉自動開啟防火牆
 </pre>
 firewalld 的區域（zone）可用來設定網路連線、介面等所處的運作環境，對內使用的區域其防火牆規則會較為寬鬆，反之若是對外的區域其規則會較為嚴謹。
@@ -152,3 +153,7 @@ firewalld 的區域（zone）可用來設定網路連線、介面等所處的運
 一條網路連線或介面只能隸屬於一個區域，我們可以自訂區域的設定，也可以直接從 firewalld 預設的幾個區域中選擇：
 ![image](https://user-images.githubusercontent.com/79677968/173216905-a421968d-6009-4b9f-ac04-0e3a8b4ccee5.png)
 <br>from https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/
+<pre>
+firewall-cmd --get-zones            列出已定義好的區域
+sudo firewall-cmd --list-all-zones  列出所有區域及詳細內容
+</pre>
