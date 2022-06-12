@@ -3,8 +3,8 @@
 <pre>
 補充
 '!!' 會輸出上個指令
-'$$'輸出當前shell的PID
-'$_'輸出最後一個參數(指令的最末參數或執行指令後的輸出)
+'$$' 輸出當前shell的PID
+'$_' 輸出最後一個參數(指令的最末參數或執行指令後的輸出)
 </pre>
 # tar
 <pre>
@@ -140,4 +140,10 @@ renice -n 數字 PID 更新nice值
 <pre>
 env         通常用來顯示系統環境變量
 set | more  更多環境變量
+</pre>
+# 防火牆
+<pre>
+systemctl status firewalld  查看防火牆狀態
+systemctl stop firewalld    停用防火牆
+systemctl disable firewalld 關閉自動開啟防火牆
 </pre>
