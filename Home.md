@@ -155,11 +155,13 @@ firewalld 的區域（zone）可用來設定網路連線、介面等所處的運
 <br>from https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/
 <pre>
 firewall-cmd --get-zones                           列出已定義好的區域
-sudo firewall-cmd --list-all-zones                 列出所有區域及詳細內容
+firewall-cmd --list-all-zones                      列出所有區域及詳細內容
 firewall-cmd --set-default-zone=區域               改變預設區域
 firewall-cmd --get-services                        取得目前所有服務
 firewall-cmd --zone=區域 --add-service=服務         在區域上添加服務
 firewall-cmd --zone=區域 --remove-service=服務      在區域上刪除服務
                         ↑
 (都是暫時設定，設定指令前加上--permanent才會永久保存)
+firewall-cmd --zone=區域 --add-port=埠號/tcp        設定連接埠
+firewall-cmd --reload                              重新載入設定(reload不用斷線，restart會斷線)
 </pre>
