@@ -165,3 +165,4 @@ firewall-cmd --zone=區域 --remove-service=服務      在區域上刪除服務
 firewall-cmd --zone=區域 --add-port=埠號/tcp        設定連接埠
 firewall-cmd --reload                              重新載入設定(reload不用斷線，restart會斷線)
 </pre>
+[服務與白名單設定](https://blog.gtwang.org/linux/centos-7-firewalld-command-setup-tutorial/2/)
