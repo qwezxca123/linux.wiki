@@ -136,3 +136,8 @@ renice -n 數字 PID 更新nice值
 # su -
 <pre>仿照使用者登入，進入一個完整的shell環境(環境變數改變)</pre>
 ![image](https://user-images.githubusercontent.com/79677968/173215157-20168cdc-8ebc-4d6b-9d8f-7c1e4295a0ba.png)
+# 環境變量
+<pre>
+env         通常用來顯示系統環境變量
+set | more  更多環境變量
+</pre>
